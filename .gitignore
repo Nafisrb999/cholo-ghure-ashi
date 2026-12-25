@@ -1,0 +1,7 @@
+node_modules/
+shots/
+site/
+.wrangler/
+.env
+.DS_Store
+Thumbs.db
